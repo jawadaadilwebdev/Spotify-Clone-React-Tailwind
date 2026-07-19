@@ -10,14 +10,6 @@ A modern and responsive Spotify-inspired music player UI built using **React.js*
 
 ---
 
-## 📸 Preview
-
-> Add screenshots or a GIF here.
-
-| Home Page | Music Player |
-|-----------|--------------|
-| ![Home](./screenshots/home.png) | ![Player](./screenshots/player.png) |
-
 ---
 
 ## ✨ Features
@@ -176,8 +168,7 @@ git push origin feature/new-feature
 ### Jawad Aadil
 
 - GitHub: https://github.com/jawadaadilwebdev
-- LinkedIn: *(Add your LinkedIn)*
-- Portfolio: *(Add your Portfolio URL)*
+
 
 ---
 

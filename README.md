@@ -6,7 +6,7 @@ A modern and responsive Spotify-inspired music player UI built using **React.js*
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** *(Add your Vercel link here)*
+🔗 **Live Website:** *(https://spotify-clone-react-tailwind-sigma.vercel.app/)*
 
 ---
 
